@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "1.4.0"
+  version: "1.5.0"
 
 package:
   name: gfw-api-python-client
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gfw-api-python-client/gfw_api_python_client-${{ version }}.tar.gz
-  sha256: 38fd67fe4751972acf18e048942cb3cc00971f7ee72e4d5e1d14b3fd5fbae96c
+  sha256: 72a9beb2ecb172f87049c54b987924d688feac25a987a76f4bfd501105c2caa3
 
 build:
   number: 0
